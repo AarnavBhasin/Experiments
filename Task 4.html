@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Cards</title>
+<style>
+body{font-family:Arial;background:#eee}
+.grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:15px;
+  max-width:500px;
+  margin:40px auto;
+}
+.card{
+  border:1px solid #aaa;
+  border-radius:8px;
+  padding:12px;
+  background:#fff;
+}
+.price{color:green;font-weight:bold}
+button{
+  margin-top:8px;
+  padding:5px 10px;
+  border:none;
+  background:#007bff;
+  color:#fff;
+  border-radius:4px;
+}
+</style>
+</head>
+
+<body>
+<div class="grid">
+  <div class="card"><h4>Headphones</h4><div class="price">₹1999</div><p>Clear sound</p><button>Buy</button></div>
+  <div class="card"><h4>Keyboard</h4><div class="price">₹1299</div><p>Smooth keys</p><button>Buy</button></div>
+  <div class="card"><h4>Mouse</h4><div class="price">₹799</div><p>Fast use</p><button>Buy</button></div>
+  <div class="card"><h4>USB</h4><div class="price">₹599</div><p>32GB</p><button>Buy</button></div>
+</div>
+</body>
+</html>

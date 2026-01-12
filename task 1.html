@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>CSS Border Properties Demo</title>
+<style>
+body{font-family:Arial;background:#eee;padding:20px}
+h1{text-align:center}
+.box{padding:20px;background:#fff;text-align:center}
+.wrap{display:grid;grid-template-columns:repeat(3,1fr);gap:15px;margin-top:20px}
+
+.b1{border:3px solid blue}
+.b2{border-top:3px solid red;border-right:3px dashed green;border-bottom:3px dotted blue;border-left:3px double black}
+.b3{border:3px dashed purple}
+.b4{border:4px double brown}
+.b5{border:3px solid teal;border-radius:15px}
+.b6{border:3px solid black;outline:3px dashed red;outline-offset:6px}
+</style>
+</head>
+
+<body>
+<h1>CSS Border Properties Demo</h1>
+
+<div class="wrap">
+  <div class="box b1">Border Shorthand</div>
+  <div class="box b2">Different Borders</div>
+  <div class="box b3">Dashed Border</div>
+  <div class="box b4">Double Border</div>
+  <div class="box b5">Rounded Corners</div>
+  <div class="box b6">Outline & Offset</div>
+</div>
+
+</body>
+</html>

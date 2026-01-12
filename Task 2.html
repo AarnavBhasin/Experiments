@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Box Model Demo</title>
+<style>
+body {
+  background: #f2f2f2;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  width: 320px;
+  margin: 40px;
+  padding: 20px;
+  border: 6px solid #444;
+  background: #ffd966;
+  box-sizing: border-box;
+}
+
+.inner {
+  background: #9ad0f5;
+  padding: 10px;
+  text-align: center;
+}
+</style>
+</head>
+<body>
+
+<h2>CSS Box Model</h2>
+
+<div class="box">
+  <div class="inner">
+    Content: 320px width<br>
+    Padding: 20px<br>
+    Border: 6px<br>
+    Margin: 40px
+  </div>
+</div>
+
+<p><b>box-sizing: border-box</b> keeps the total width fixed even after adding padding and border.</p>
+
+</body>
+</html>
